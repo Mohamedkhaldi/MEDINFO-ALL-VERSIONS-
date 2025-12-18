@@ -1,0 +1,25 @@
+{
+    "timestamp": "2025-11-09T16:10:25.270838",
+    "model_performance": {
+        "T5": {
+            "accuracy": 0.3658137868551141,
+            "response_time": 0.9994889907836914,
+            "performance_score": 0.3660008166455965
+        },
+        "GPT-2 + LoRA": {
+            "accuracy": 0.5706384976901167,
+            "response_time": 2.1325079441070556,
+            "performance_score": 0.26759032681074485
+        },
+        "FLAN-T5": {
+            "accuracy": 0.39512877026794224,
+            "response_time": 1.2677786674499512,
+            "performance_score": 0.31167015222200917
+        }
+    },
+    "winners": {
+        "accuracy": "GPT-2 + LoRA",
+        "speed": "T5",
+        "overall": "T5"
+    }
+}

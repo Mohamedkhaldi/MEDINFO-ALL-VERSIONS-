@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SocialPulse Monastir - Perspectives &amp; Clôture</title>
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&amp;family=Lato:wght@300;400;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Lato', sans-serif;
+            overflow: hidden;
+            background-color: #0f172a;
+        }
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: #0f172a;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* Background Elements */
+        .bg-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background-color: rgba(56, 189, 248, 0.03);
+            border-radius: 50%;
+            top: -100px;
+            right: -100px;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* Timeline Styles */
+        .roadmap-container {
+            position: relative;
+            padding: 40px 60px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            z-index: 10;
+        }
+
+        .milestone-card {
+            background-color: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 24px;
+            position: relative;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .milestone-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.2);
+            background-color: rgba(30, 41, 59, 0.8);
+        }
+
+        .card-number {
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            width: 32px;
+            height: 32px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 14px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0 0;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 12px;
+            font-size: 13px;
+            color: #cbd5e1;
+            line-height: 1.4;
+        }
+
+        /* Connecting Line */
+        .roadmap-line {
+            position: absolute;
+            top: 50px;
+            left: 60px;
+            right: 60px;
+            height: 2px;
+            background-color: rgba(255, 255, 255, 0.1);
+            z-index: -1;
+            display: none; /* Hidden for grid layout, optional visual */
+        }
+
+        /* Closing Section */
+        .closing-section {
+            margin-top: auto;
+            background-color: rgba(15, 23, 42, 0.8);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 30px 60px;
+            text-align: center;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .thank-you-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 36px;
+            background-color: transparent;
+            color: white;
+            letter-spacing: -1px;
+        }
+
+        .qa-box {
+            background-color: rgba(59, 130, 246, 0.1);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .contact-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            font-size: 11px;
+            color: #94a3b8;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide-container">
+<!-- Background -->
+<div class="bg-glow"></div>
+<!-- Header -->
+<div class="relative z-10 w-full px-12 pt-8 pb-4 flex justify-between items-end border-b border-gray-800">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="px-3 py-1 text-xs font-bold uppercase tracking-wider text-purple-400 bg-purple-900/30 rounded-full">Phase 6</span>
+<span class="text-sm text-gray-400 uppercase tracking-widest">Futur &amp; Clôture</span>
+</div>
+<h2 class="text-3xl font-bold font-montserrat text-white">Feuille de <span class="text-purple-400">Route</span></h2>
+</div>
+<div class="text-right">
+<p class="text-gray-400 text-sm font-semibold">Prochaines Étapes &amp; Perspectives</p>
+</div>
+</div>
+<!-- Main Content: Roadmap Grid -->
+<div class="flex-1 px-12 py-8">
+<div class="grid grid-cols-3 gap-8 h-full pb-8">
+<!-- Milestone 1: Short Term -->
+<div class="milestone-card border-t-4 border-t-emerald-400">
+<div class="card-number bg-emerald-500 text-white">1</div>
+<div class="flex items-center gap-3 mb-4">
+<i class="fas fa-tools text-2xl text-emerald-400"></i>
+<div>
+<h3 class="font-bold text-lg text-white font-montserrat">Optimisation</h3>
+<p class="text-xs text-emerald-400 font-bold uppercase tracking-wider">Court Terme (6 mois)</p>
+</div>
+</div>
+<ul class="feature-list">
+<li class="feature-item">
+<i class="fas fa-compress-arrows-alt text-emerald-500 mt-1"></i>
+<p><strong>Quantization &amp; Distillation :</strong> Réduction de la taille des modèles (2D CNN, BERT) pour l'inférence sur edge devices.</p>
+</li>
+<li class="feature-item">
+<i class="fas fa-bug text-emerald-500 mt-1"></i>
+<p><strong>Stabilisation :</strong> Renforcement de la pipeline de données et gestion des erreurs APIs.</p>
+</li>
+</ul>
+</div>
+<!-- Milestone 2: Medium Term -->
+<div class="milestone-card border-t-4 border-t-blue-400">
+<div class="card-number bg-blue-500 text-white">2</div>
+<div class="flex items-center gap-3 mb-4">
+<i class="fas fa-globe-africa text-2xl text-blue-400"></i>
+<div>
+<h3 class="font-bold text-lg text-white font-montserrat">Extension</h3>
+<p class="text-xs text-blue-400 font-bold uppercase tracking-wider">Moyen Terme (1 an)</p>
+</div>
+</div>
+<ul class="feature-list">
+<li class="feature-item">
+<i class="fas fa-language text-blue-500 mt-1"></i>
+<p><strong>Dialectes Maghrébins :</strong> Extension du dataset pour couvrir l'Algérien et le Marocain.</p>
+</li>
+<li class="feature-item">
+<i class="fas fa-mobile-alt text-blue-500 mt-1"></i>
+<p><strong>Version Mobile :</strong> Application légère pour les agents de terrain (alertes push).</p>
+</li>
+</ul>
+</div>
+<!-- Milestone 3: Long Term -->
+<div class="milestone-card border-t-4 border-t-purple-400">
+<div class="card-number bg-purple-500 text-white">3</div>
+<div class="flex items-center gap-3 mb-4">
+<i class="fas fa-brain text-2xl text-purple-400"></i>
+<div>
+<h3 class="font-bold text-lg text-white font-montserrat">Innovation</h3>
+<p class="text-xs text-purple-400 font-bold uppercase tracking-wider">Long Terme (2 ans+)</p>
+</div>
+</div>
+<ul class="feature-list">
+<li class="feature-item">
+<i class="fas fa-project-diagram text-purple-500 mt-1"></i>
+<p><strong>Fusion Fine-Grained :</strong> Attention mechanism croisé entre les modalités (texte-image).</p>
+</li>
+<li class="feature-item">
+<i class="fas fa-user-cog text-purple-500 mt-1"></i>
+<p><strong>Personnalisation :</strong> Apprentissage fédéré pour adapter les alertes aux préférences des utilisateurs.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Closing Section -->
+<div class="closing-section">
+<div class="text-left">
+<h1 class="thank-you-text">Merci de votre attention</h1>
+<div class="flex gap-3 mt-2">
+<div class="contact-pill"><i class="fas fa-envelope"></i> contact@socialpulse.tn</div>
+<div class="contact-pill"><i class="fab fa-github"></i> github.com/socialpulse</div>
+</div>
+</div>
+<div class="flex flex-col items-end">
+<div class="qa-box">
+<i class="far fa-comments text-3xl text-blue-400"></i>
+<div class="text-left">
+<p class="text-sm font-bold text-white uppercase tracking-wider">Session Q&amp;A</p>
+<p class="text-xs text-blue-300">Nous sommes prêts pour vos questions</p>
+</div>
+</div>
+<div class="mt-3 flex -space-x-2">
+<!-- Team Avatars Placeholders -->
+<div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-800 flex items-center justify-center text-[10px] text-white font-bold">KM</div>
+<div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-800 flex items-center justify-center text-[10px] text-white font-bold">BG</div>
+<div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-800 flex items-center justify-center text-[10px] text-white font-bold">ML</div>
+<div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-800 flex items-center justify-center text-[10px] text-white font-bold">HS</div>
+<div class="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-800 flex items-center justify-center text-[10px] text-white font-bold">BF</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<div class="absolute bottom-0 left-0 w-full px-12 py-2 flex justify-between items-center text-[10px] text-gray-600 border-t border-gray-800 bg-slate-900/50">
+<p>SocialPulse Monastir - Soutenance PFE</p>
+<p>28</p>
+</div>
+</div>
+</body>
+</html>
